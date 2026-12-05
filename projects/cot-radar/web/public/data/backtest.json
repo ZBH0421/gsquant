@@ -58,7 +58,7 @@
       "sample_count": 5,
       "median_forward_return": 0.024064503067608767,
       "reversal_win_rate": 0.6,
-      "median_max_adverse_excursion": 0.022219163320280955
+      "median_max_adverse_excursion": 0.018888191683538502
     },
     {
       "symbol": "ES",
@@ -85,10 +85,10 @@
       "state": "EXTREME_LONG",
       "extreme_direction": "long",
       "horizon_weeks": 1,
-      "sample_count": 30,
-      "median_forward_return": 0.02205911985416409,
-      "reversal_win_rate": 0.23333333333333334,
-      "median_max_adverse_excursion": 0.02205911985416409
+      "sample_count": 31,
+      "median_forward_return": 0.02055418179477564,
+      "reversal_win_rate": 0.22580645161290322,
+      "median_max_adverse_excursion": 0.02055418179477564
     },
     {
       "symbol": "ES",
@@ -155,10 +155,10 @@
       "state": "EXTREME_SHORT",
       "extreme_direction": "short",
       "horizon_weeks": 13,
-      "sample_count": 25,
-      "median_forward_return": 0.1451188260213241,
-      "reversal_win_rate": 0.96,
-      "median_max_adverse_excursion": 0.024933577408336127
+      "sample_count": 26,
+      "median_forward_return": 0.13976345622103914,
+      "reversal_win_rate": 0.9615384615384616,
+      "median_max_adverse_excursion": 0.035621965884866824
     },
     {
       "symbol": "ES",
@@ -205,9 +205,9 @@
       "state": "UNWINDING_SHORT",
       "extreme_direction": "short",
       "horizon_weeks": 1,
-      "sample_count": 38,
+      "sample_count": 39,
       "median_forward_return": 0.0019500001387040555,
-      "reversal_win_rate": 0.5263157894736842,
+      "reversal_win_rate": 0.5128205128205128,
       "median_max_adverse_excursion": 0.0
     },
     {
@@ -218,7 +218,7 @@
       "sample_count": 37,
       "median_forward_return": 0.03224157262472982,
       "reversal_win_rate": 0.7297297297297297,
-      "median_max_adverse_excursion": 0.022219163320280955
+      "median_max_adverse_excursion": 0.018888191683538502
     },
     {
       "symbol": "ES",
@@ -235,10 +235,10 @@
       "state": "UNWINDING_SHORT",
       "extreme_direction": "short",
       "horizon_weeks": 13,
-      "sample_count": 31,
-      "median_forward_return": 0.18223346397027873,
-      "reversal_win_rate": 0.9354838709677419,
-      "median_max_adverse_excursion": 0.04650612969044565
+      "sample_count": 33,
+      "median_forward_return": 0.17156831315108168,
+      "reversal_win_rate": 0.9393939393939394,
+      "median_max_adverse_excursion": 0.04631035436139752
     },
     {
       "symbol": "NQ",
@@ -287,7 +287,7 @@
       "horizon_weeks": 1,
       "sample_count": 40,
       "median_forward_return": 0.028271103820493027,
-      "reversal_win_rate": 0.275,
+      "reversal_win_rate": 0.3,
       "median_max_adverse_excursion": 0.028271103820493027
     },
     {
@@ -335,9 +335,9 @@
       "state": "EXTREME_SHORT",
       "extreme_direction": "short",
       "horizon_weeks": 4,
-      "sample_count": 38,
-      "median_forward_return": 0.07370306757746181,
-      "reversal_win_rate": 0.8421052631578947,
+      "sample_count": 39,
+      "median_forward_return": 0.07011283256418799,
+      "reversal_win_rate": 0.8205128205128205,
       "median_max_adverse_excursion": 0.0
     },
     {
@@ -365,10 +365,10 @@
       "state": "UNWINDING_LONG",
       "extreme_direction": "long",
       "horizon_weeks": 1,
-      "sample_count": 50,
-      "median_forward_return": 0.01974161574365385,
-      "reversal_win_rate": 0.38,
-      "median_max_adverse_excursion": 0.01974161574365385
+      "sample_count": 51,
+      "median_forward_return": 0.018192059989488252,
+      "reversal_win_rate": 0.37254901960784315,
+      "median_max_adverse_excursion": 0.018192059989488252
     },
     {
       "symbol": "NQ",
@@ -415,10 +415,10 @@
       "state": "UNWINDING_SHORT",
       "extreme_direction": "short",
       "horizon_weeks": 4,
-      "sample_count": 46,
-      "median_forward_return": 0.06221522882071129,
-      "reversal_win_rate": 0.6956521739130435,
-      "median_max_adverse_excursion": 0.017888192501979483
+      "sample_count": 47,
+      "median_forward_return": 0.06075461322297482,
+      "reversal_win_rate": 0.6808510638297872,
+      "median_max_adverse_excursion": 0.018995315368259047
     },
     {
       "symbol": "NQ",
@@ -5982,7 +5982,7 @@
       "available_date": "2025-09-05T00:00:00",
       "horizon_weeks": 13,
       "baseline_date": "2025-10-01T00:00:00",
-      "forward_return": 0.0678239596680803,
+      "forward_return": 0.07456819859486519,
       "reversal_win": true,
       "max_adverse_excursion": 0.04650612969044565
     },
@@ -6026,7 +6026,7 @@
       "available_date": "2025-09-12T00:00:00",
       "horizon_weeks": 13,
       "baseline_date": "2025-10-01T00:00:00",
-      "forward_return": 0.0678239596680803,
+      "forward_return": 0.07456819859486519,
       "reversal_win": true,
       "max_adverse_excursion": 0.04650612969044565
     },
@@ -6070,7 +6070,7 @@
       "available_date": "2025-09-19T00:00:00",
       "horizon_weeks": 13,
       "baseline_date": "2025-10-01T00:00:00",
-      "forward_return": 0.0678239596680803,
+      "forward_return": 0.07456819859486519,
       "reversal_win": true,
       "max_adverse_excursion": 0.04650612969044565
     },
@@ -6114,7 +6114,7 @@
       "available_date": "2025-09-26T00:00:00",
       "horizon_weeks": 13,
       "baseline_date": "2025-10-01T00:00:00",
-      "forward_return": 0.0678239596680803,
+      "forward_return": 0.07456819859486519,
       "reversal_win": true,
       "max_adverse_excursion": 0.04650612969044565
     },
@@ -6158,9 +6158,9 @@
       "available_date": "2025-11-07T00:00:00",
       "horizon_weeks": 13,
       "baseline_date": "2025-12-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
+      "forward_return": 0.06769127659625895,
+      "reversal_win": true,
+      "max_adverse_excursion": 0.04631035436139752
     },
     {
       "symbol": "ES",
@@ -6202,9 +6202,9 @@
       "available_date": "2025-11-13T00:00:00",
       "horizon_weeks": 13,
       "baseline_date": "2025-12-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
+      "forward_return": 0.06769127659625895,
+      "reversal_win": true,
+      "max_adverse_excursion": 0.04631035436139752
     },
     {
       "symbol": "ES",
@@ -6246,9 +6246,9 @@
       "available_date": "2025-11-21T00:00:00",
       "horizon_weeks": 13,
       "baseline_date": "2025-12-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
+      "forward_return": 0.06769127659625895,
+      "reversal_win": true,
+      "max_adverse_excursion": 0.04631035436139752
     },
     {
       "symbol": "ES",
@@ -6367,7 +6367,7 @@
       "available_date": "2026-03-06T00:00:00",
       "horizon_weeks": 8,
       "baseline_date": "2026-04-01T00:00:00",
-      "forward_return": 0.013441731195101392,
+      "forward_return": 0.013107789910845602,
       "reversal_win": true,
       "max_adverse_excursion": 0.0
     },
@@ -6444,9 +6444,9 @@
       "available_date": "2026-06-12T00:00:00",
       "horizon_weeks": 4,
       "baseline_date": "2026-07-01T00:00:00",
-      "forward_return": -0.025045876656747845,
+      "forward_return": -0.018888191683538502,
       "reversal_win": false,
-      "max_adverse_excursion": 0.025045876656747845
+      "max_adverse_excursion": 0.018888191683538502
     },
     {
       "symbol": "ES",
@@ -6488,9 +6488,9 @@
       "available_date": "2026-06-26T00:00:00",
       "horizon_weeks": 4,
       "baseline_date": "2026-07-01T00:00:00",
-      "forward_return": -0.025045876656747845,
+      "forward_return": -0.018888191683538502,
       "reversal_win": false,
-      "max_adverse_excursion": 0.025045876656747845
+      "max_adverse_excursion": 0.018888191683538502
     },
     {
       "symbol": "ES",
@@ -6532,9 +6532,9 @@
       "available_date": "2026-07-03T00:00:00",
       "horizon_weeks": 4,
       "baseline_date": "2026-08-01T00:00:00",
-      "forward_return": -0.05049212057246455,
+      "forward_return": -0.05080499488078116,
       "reversal_win": false,
-      "max_adverse_excursion": 0.05049212057246455
+      "max_adverse_excursion": 0.05080499488078116
     },
     {
       "symbol": "ES",
@@ -6565,39 +6565,105 @@
       "available_date": "2026-10-09T00:00:00",
       "horizon_weeks": 1,
       "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": -0.006603675616940863,
+      "reversal_win": false,
+      "max_adverse_excursion": 0.006603675616940863
+    },
+    {
+      "symbol": "ES",
+      "state": "EXTREME_SHORT",
+      "extreme_direction": "short",
+      "available_date": "2026-10-09T00:00:00",
+      "horizon_weeks": 4,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "ES",
+      "state": "EXTREME_SHORT",
+      "extreme_direction": "short",
+      "available_date": "2026-10-09T00:00:00",
+      "horizon_weeks": 8,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "ES",
+      "state": "EXTREME_SHORT",
+      "extreme_direction": "short",
+      "available_date": "2026-10-09T00:00:00",
+      "horizon_weeks": 13,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "ES",
+      "state": "UNWINDING_SHORT",
+      "extreme_direction": "short",
+      "available_date": "2026-10-16T00:00:00",
+      "horizon_weeks": 1,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": -0.006603675616940863,
+      "reversal_win": false,
+      "max_adverse_excursion": 0.006603675616940863
+    },
+    {
+      "symbol": "ES",
+      "state": "UNWINDING_SHORT",
+      "extreme_direction": "short",
+      "available_date": "2026-10-16T00:00:00",
+      "horizon_weeks": 4,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "ES",
+      "state": "UNWINDING_SHORT",
+      "extreme_direction": "short",
+      "available_date": "2026-10-16T00:00:00",
+      "horizon_weeks": 8,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "ES",
+      "state": "UNWINDING_SHORT",
+      "extreme_direction": "short",
+      "available_date": "2026-10-16T00:00:00",
+      "horizon_weeks": 13,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "ES",
+      "state": "UNWINDING_SHORT",
+      "extreme_direction": "short",
+      "available_date": "2026-11-06T00:00:00",
+      "horizon_weeks": 1,
+      "baseline_date": "2026-12-01T00:00:00",
       "forward_return": 0.0,
       "reversal_win": false,
       "max_adverse_excursion": 0.0
     },
     {
       "symbol": "ES",
-      "state": "EXTREME_SHORT",
+      "state": "UNWINDING_SHORT",
       "extreme_direction": "short",
-      "available_date": "2026-10-09T00:00:00",
+      "available_date": "2026-11-06T00:00:00",
       "horizon_weeks": 4,
-      "baseline_date": "2026-11-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
-      "state": "EXTREME_SHORT",
-      "extreme_direction": "short",
-      "available_date": "2026-10-09T00:00:00",
-      "horizon_weeks": 8,
-      "baseline_date": "2026-11-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
-      "state": "EXTREME_SHORT",
-      "extreme_direction": "short",
-      "available_date": "2026-10-09T00:00:00",
-      "horizon_weeks": 13,
-      "baseline_date": "2026-11-01T00:00:00",
+      "baseline_date": "2026-12-01T00:00:00",
       "forward_return": null,
       "reversal_win": null,
       "max_adverse_excursion": null
@@ -6606,108 +6672,42 @@
       "symbol": "ES",
       "state": "UNWINDING_SHORT",
       "extreme_direction": "short",
-      "available_date": "2026-10-16T00:00:00",
+      "available_date": "2026-11-06T00:00:00",
+      "horizon_weeks": 8,
+      "baseline_date": "2026-12-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "ES",
+      "state": "UNWINDING_SHORT",
+      "extreme_direction": "short",
+      "available_date": "2026-11-06T00:00:00",
+      "horizon_weeks": 13,
+      "baseline_date": "2026-12-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "ES",
+      "state": "EXTREME_LONG",
+      "extreme_direction": "long",
+      "available_date": "2026-11-20T00:00:00",
       "horizon_weeks": 1,
-      "baseline_date": "2026-11-01T00:00:00",
+      "baseline_date": "2026-12-01T00:00:00",
       "forward_return": 0.0,
       "reversal_win": false,
       "max_adverse_excursion": 0.0
     },
     {
       "symbol": "ES",
-      "state": "UNWINDING_SHORT",
-      "extreme_direction": "short",
-      "available_date": "2026-10-16T00:00:00",
-      "horizon_weeks": 4,
-      "baseline_date": "2026-11-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
-      "state": "UNWINDING_SHORT",
-      "extreme_direction": "short",
-      "available_date": "2026-10-16T00:00:00",
-      "horizon_weeks": 8,
-      "baseline_date": "2026-11-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
-      "state": "UNWINDING_SHORT",
-      "extreme_direction": "short",
-      "available_date": "2026-10-16T00:00:00",
-      "horizon_weeks": 13,
-      "baseline_date": "2026-11-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
-      "state": "UNWINDING_SHORT",
-      "extreme_direction": "short",
-      "available_date": "2026-11-06T00:00:00",
-      "horizon_weeks": 1,
-      "baseline_date": "2026-11-27T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
-      "state": "UNWINDING_SHORT",
-      "extreme_direction": "short",
-      "available_date": "2026-11-06T00:00:00",
-      "horizon_weeks": 4,
-      "baseline_date": "2026-11-27T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
-      "state": "UNWINDING_SHORT",
-      "extreme_direction": "short",
-      "available_date": "2026-11-06T00:00:00",
-      "horizon_weeks": 8,
-      "baseline_date": "2026-11-27T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
-      "state": "UNWINDING_SHORT",
-      "extreme_direction": "short",
-      "available_date": "2026-11-06T00:00:00",
-      "horizon_weeks": 13,
-      "baseline_date": "2026-11-27T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
-      "state": "EXTREME_LONG",
-      "extreme_direction": "long",
-      "available_date": "2026-11-20T00:00:00",
-      "horizon_weeks": 1,
-      "baseline_date": "2026-11-27T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "ES",
       "state": "EXTREME_LONG",
       "extreme_direction": "long",
       "available_date": "2026-11-20T00:00:00",
       "horizon_weeks": 4,
-      "baseline_date": "2026-11-27T00:00:00",
+      "baseline_date": "2026-12-01T00:00:00",
       "forward_return": null,
       "reversal_win": null,
       "max_adverse_excursion": null
@@ -6718,7 +6718,7 @@
       "extreme_direction": "long",
       "available_date": "2026-11-20T00:00:00",
       "horizon_weeks": 8,
-      "baseline_date": "2026-11-27T00:00:00",
+      "baseline_date": "2026-12-01T00:00:00",
       "forward_return": null,
       "reversal_win": null,
       "max_adverse_excursion": null
@@ -6729,7 +6729,7 @@
       "extreme_direction": "long",
       "available_date": "2026-11-20T00:00:00",
       "horizon_weeks": 13,
-      "baseline_date": "2026-11-27T00:00:00",
+      "baseline_date": "2026-12-01T00:00:00",
       "forward_return": null,
       "reversal_win": null,
       "max_adverse_excursion": null
@@ -14518,7 +14518,7 @@
       "available_date": "2025-10-03T00:00:00",
       "horizon_weeks": 13,
       "baseline_date": "2025-11-01T00:00:00",
-      "forward_return": 0.05125553529975768,
+      "forward_return": 0.056778317552735214,
       "reversal_win": false,
       "max_adverse_excursion": 0.1946225587908761
     },
@@ -14628,9 +14628,9 @@
       "available_date": "2026-07-03T00:00:00",
       "horizon_weeks": 4,
       "baseline_date": "2026-08-01T00:00:00",
-      "forward_return": -0.09176016886427063,
+      "forward_return": -0.08698872115016809,
       "reversal_win": false,
-      "max_adverse_excursion": 0.09176016886427063
+      "max_adverse_excursion": 0.08698872115016809
     },
     {
       "symbol": "NQ",
@@ -14672,9 +14672,9 @@
       "available_date": "2026-07-10T00:00:00",
       "horizon_weeks": 4,
       "baseline_date": "2026-08-01T00:00:00",
-      "forward_return": -0.09176016886427063,
+      "forward_return": -0.08698872115016809,
       "reversal_win": false,
-      "max_adverse_excursion": 0.09176016886427063
+      "max_adverse_excursion": 0.08698872115016809
     },
     {
       "symbol": "NQ",
@@ -14716,9 +14716,9 @@
       "available_date": "2026-07-17T00:00:00",
       "horizon_weeks": 4,
       "baseline_date": "2026-08-01T00:00:00",
-      "forward_return": -0.09176016886427063,
+      "forward_return": -0.08698872115016809,
       "reversal_win": false,
-      "max_adverse_excursion": 0.09176016886427063
+      "max_adverse_excursion": 0.08698872115016809
     },
     {
       "symbol": "NQ",
@@ -14760,9 +14760,9 @@
       "available_date": "2026-07-31T00:00:00",
       "horizon_weeks": 4,
       "baseline_date": "2026-08-01T00:00:00",
-      "forward_return": -0.09176016886427063,
+      "forward_return": -0.08698872115016809,
       "reversal_win": false,
-      "max_adverse_excursion": 0.09176016886427063
+      "max_adverse_excursion": 0.08698872115016809
     },
     {
       "symbol": "NQ",
@@ -14804,9 +14804,9 @@
       "available_date": "2026-08-07T00:00:00",
       "horizon_weeks": 4,
       "baseline_date": "2026-09-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
+      "forward_return": -0.11538727460299969,
+      "reversal_win": false,
+      "max_adverse_excursion": 0.11538727460299969
     },
     {
       "symbol": "NQ",
@@ -14848,9 +14848,9 @@
       "available_date": "2026-08-28T00:00:00",
       "horizon_weeks": 4,
       "baseline_date": "2026-09-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
+      "forward_return": -0.11538727460299969,
+      "reversal_win": false,
+      "max_adverse_excursion": 0.11538727460299969
     },
     {
       "symbol": "NQ",
@@ -14881,9 +14881,9 @@
       "available_date": "2026-09-18T00:00:00",
       "horizon_weeks": 1,
       "baseline_date": "2026-10-01T00:00:00",
-      "forward_return": -0.0572057532457384,
+      "forward_return": -0.04683625581499773,
       "reversal_win": false,
-      "max_adverse_excursion": 0.0572057532457384
+      "max_adverse_excursion": 0.04683625581499773
     },
     {
       "symbol": "NQ",
@@ -14925,39 +14925,61 @@
       "available_date": "2026-10-23T00:00:00",
       "horizon_weeks": 1,
       "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": -0.005682672841744507,
+      "reversal_win": true,
+      "max_adverse_excursion": 0.0
+    },
+    {
+      "symbol": "NQ",
+      "state": "EXTREME_LONG",
+      "extreme_direction": "long",
+      "available_date": "2026-10-23T00:00:00",
+      "horizon_weeks": 4,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "NQ",
+      "state": "EXTREME_LONG",
+      "extreme_direction": "long",
+      "available_date": "2026-10-23T00:00:00",
+      "horizon_weeks": 8,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "NQ",
+      "state": "EXTREME_LONG",
+      "extreme_direction": "long",
+      "available_date": "2026-10-23T00:00:00",
+      "horizon_weeks": 13,
+      "baseline_date": "2026-11-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "NQ",
+      "state": "UNWINDING_LONG",
+      "extreme_direction": "long",
+      "available_date": "2026-11-20T00:00:00",
+      "horizon_weeks": 1,
+      "baseline_date": "2026-12-01T00:00:00",
       "forward_return": 0.0,
       "reversal_win": false,
       "max_adverse_excursion": 0.0
     },
     {
       "symbol": "NQ",
-      "state": "EXTREME_LONG",
+      "state": "UNWINDING_LONG",
       "extreme_direction": "long",
-      "available_date": "2026-10-23T00:00:00",
+      "available_date": "2026-11-20T00:00:00",
       "horizon_weeks": 4,
-      "baseline_date": "2026-11-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "NQ",
-      "state": "EXTREME_LONG",
-      "extreme_direction": "long",
-      "available_date": "2026-10-23T00:00:00",
-      "horizon_weeks": 8,
-      "baseline_date": "2026-11-01T00:00:00",
-      "forward_return": null,
-      "reversal_win": null,
-      "max_adverse_excursion": null
-    },
-    {
-      "symbol": "NQ",
-      "state": "EXTREME_LONG",
-      "extreme_direction": "long",
-      "available_date": "2026-10-23T00:00:00",
-      "horizon_weeks": 13,
-      "baseline_date": "2026-11-01T00:00:00",
+      "baseline_date": "2026-12-01T00:00:00",
       "forward_return": null,
       "reversal_win": null,
       "max_adverse_excursion": null
@@ -14967,41 +14989,63 @@
       "state": "UNWINDING_LONG",
       "extreme_direction": "long",
       "available_date": "2026-11-20T00:00:00",
+      "horizon_weeks": 8,
+      "baseline_date": "2026-12-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "NQ",
+      "state": "UNWINDING_LONG",
+      "extreme_direction": "long",
+      "available_date": "2026-11-20T00:00:00",
+      "horizon_weeks": 13,
+      "baseline_date": "2026-12-01T00:00:00",
+      "forward_return": null,
+      "reversal_win": null,
+      "max_adverse_excursion": null
+    },
+    {
+      "symbol": "NQ",
+      "state": "CONFIRMED_BEARISH",
+      "extreme_direction": "long",
+      "available_date": "2026-12-04T00:00:00",
       "horizon_weeks": 1,
-      "baseline_date": "2026-11-27T00:00:00",
+      "baseline_date": "2026-12-04T00:00:00",
       "forward_return": null,
       "reversal_win": null,
       "max_adverse_excursion": null
     },
     {
       "symbol": "NQ",
-      "state": "UNWINDING_LONG",
+      "state": "CONFIRMED_BEARISH",
       "extreme_direction": "long",
-      "available_date": "2026-11-20T00:00:00",
+      "available_date": "2026-12-04T00:00:00",
       "horizon_weeks": 4,
-      "baseline_date": "2026-11-27T00:00:00",
+      "baseline_date": "2026-12-04T00:00:00",
       "forward_return": null,
       "reversal_win": null,
       "max_adverse_excursion": null
     },
     {
       "symbol": "NQ",
-      "state": "UNWINDING_LONG",
+      "state": "CONFIRMED_BEARISH",
       "extreme_direction": "long",
-      "available_date": "2026-11-20T00:00:00",
+      "available_date": "2026-12-04T00:00:00",
       "horizon_weeks": 8,
-      "baseline_date": "2026-11-27T00:00:00",
+      "baseline_date": "2026-12-04T00:00:00",
       "forward_return": null,
       "reversal_win": null,
       "max_adverse_excursion": null
     },
     {
       "symbol": "NQ",
-      "state": "UNWINDING_LONG",
+      "state": "CONFIRMED_BEARISH",
       "extreme_direction": "long",
-      "available_date": "2026-11-20T00:00:00",
+      "available_date": "2026-12-04T00:00:00",
       "horizon_weeks": 13,
-      "baseline_date": "2026-11-27T00:00:00",
+      "baseline_date": "2026-12-04T00:00:00",
       "forward_return": null,
       "reversal_win": null,
       "max_adverse_excursion": null
