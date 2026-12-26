@@ -9447,7 +9447,7 @@
       "leveraged_percentile": 95.51282051282051,
       "asset_manager_net_pct_oi": 41.51637288702324,
       "asset_manager_percentile": 23.717948717948715,
-      "price_normalized": 1638.0352194757213
+      "price_normalized": 1666.949991203378
     },
     {
       "symbol": "ES",
@@ -9469,7 +9469,7 @@
       "leveraged_percentile": 95.51282051282051,
       "asset_manager_net_pct_oi": 42.45620140543598,
       "asset_manager_percentile": 27.564102564102566,
-      "price_normalized": 1638.0352194757213
+      "price_normalized": null
     },
     {
       "symbol": "ES",
@@ -9480,7 +9480,7 @@
       "leveraged_percentile": 100.0,
       "asset_manager_net_pct_oi": 35.186701371810116,
       "asset_manager_percentile": 2.564102564102564,
-      "price_normalized": 1638.0352194757213
+      "price_normalized": 1666.949991203378
     },
     {
       "symbol": "ES",
@@ -9491,7 +9491,18 @@
       "leveraged_percentile": 99.35897435897436,
       "asset_manager_net_pct_oi": 33.1690989910152,
       "asset_manager_percentile": 0.641025641025641,
-      "price_normalized": null
+      "price_normalized": 1666.949991203378
+    },
+    {
+      "symbol": "ES",
+      "report_date": "2026-12-21T00:00:00",
+      "state": "UNWINDING_LONG",
+      "extreme_direction": "long",
+      "leveraged_net_pct_oi": -19.84846718731787,
+      "leveraged_percentile": 21.794871794871796,
+      "asset_manager_net_pct_oi": 47.7869321493287,
+      "asset_manager_percentile": 78.2051282051282,
+      "price_normalized": 1666.949991203378
     },
     {
       "symbol": "NQ",
@@ -21239,7 +21250,7 @@
       "leveraged_percentile": 86.53846153846155,
       "asset_manager_net_pct_oi": 27.289740862654998,
       "asset_manager_percentile": 54.48717948717948,
-      "price_normalized": 1261.9430355584643
+      "price_normalized": 1267.4159894924376
     },
     {
       "symbol": "NQ",
@@ -21261,7 +21272,7 @@
       "leveraged_percentile": 91.02564102564102,
       "asset_manager_net_pct_oi": 27.836724674049425,
       "asset_manager_percentile": 59.61538461538461,
-      "price_normalized": 1261.9430355584643
+      "price_normalized": null
     },
     {
       "symbol": "NQ",
@@ -21272,7 +21283,7 @@
       "leveraged_percentile": 89.1025641025641,
       "asset_manager_net_pct_oi": 25.78674758678421,
       "asset_manager_percentile": 39.743589743589745,
-      "price_normalized": 1261.9430355584643
+      "price_normalized": 1267.4159894924376
     },
     {
       "symbol": "NQ",
@@ -21283,7 +21294,18 @@
       "leveraged_percentile": 94.87179487179486,
       "asset_manager_net_pct_oi": 21.919037733545,
       "asset_manager_percentile": 17.307692307692307,
-      "price_normalized": null
+      "price_normalized": 1267.4159894924376
+    },
+    {
+      "symbol": "NQ",
+      "report_date": "2026-12-21T00:00:00",
+      "state": "UNWINDING_LONG",
+      "extreme_direction": "long",
+      "leveraged_net_pct_oi": -3.839509505263564,
+      "leveraged_percentile": 82.6923076923077,
+      "asset_manager_net_pct_oi": 28.072725870512475,
+      "asset_manager_percentile": 62.82051282051282,
+      "price_normalized": 1267.4159894924376
     }
   ]
 }
